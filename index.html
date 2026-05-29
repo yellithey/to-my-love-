@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>for her ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      background:black;
+      overflow-x:hidden;
+      font-family:'Cormorant Garamond', serif;
+      color:white;
+    }
+
+    section{
+      width:100%;
+      min-height:100vh;
+      position:relative;
+    }
+
+    /* INTRO */
+
+    #intro{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-direction:column;
+      overflow:hidden;
+      background:black;
+    }
+
+    #intro img{
+      width:320px;
+      max-width:80%;
+      border-radius:20px;
+      opacity:.85;
+      filter:grayscale(100%) contrast(120%);
+      animation:float 4s ease-in-out infinite;
+    }
+
+    #introText{
+      margin-top:30px;
+      font-size:2rem;
+      letter-spacing:2px;
+      text-align:center;
+      width:80%;
+      animation:fadeIn 2s ease;
+    }
+
+    #enterBtn{
+      margin-top:40px;
+      padding:14px 45px;
+      background:transparent;
+      border:1px solid white;
+      color:white;
+      font-size:1rem;
+      letter-spacing:4px;
+      cursor:pointer;
+      opacity:0;
+      transition:.4s;
+    }
+
+    #enterBtn:hover{
+      background:white;
+      color:black;
+    }
+
+    /* TIMELINE */
+
+    #timeline{
+      background:black;
+      padding-top:100px;
+      overflow:hidden;
+    }
+
+    .road{
+      position:absolute;
+      top:50%;
+      left:0;
+      width:5000px;
+      height:4px;
+      background:white;
+      opacity:.2;
+    }
+
+    .car{
+      position:fixed;
+      bottom:120px;
+      left:50px;
+      font-size:4rem;
+      z-index:999;
+      transition:transform .3s linear;
+    }
+
+    .stop{
+      width:100vw;
+      height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-direction:column;
+      position:relative;
+    }
+
+    .stop h1{
+      font-size:4rem;
+      margin-bottom:20px;
+      font-weight:300;
+      letter-spacing:4px;
+      text-transform:uppercase;
+    }
+
+    .stop p{
+      width:70%;
+      text-align:center;
+      font-size:1.4rem;
+      opacity:.8;
+      line-height:1.7;
+    }
+
+    .emoji{
+      font-size:5rem;
+      margin-bottom:30px;
+      animation:float 3s ease-in-out infinite;
+    }
+
+    /* DONT PRESS */
+
+    #dontPress{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-direction:column;
+    }
+
+    #dangerBtn{
+      padding:20px 60px;
+      border:1px solid white;
+      background:transparent;
+      color:white;
+      font-size:1.2rem;
+      letter-spacing:6px;
+      cursor:pointer;
+      transition:.4s;
+    }
+
+    #dangerBtn:hover{
+      background:white;
+      color:black;
+    }
+
+    /* FINAL */
+
+    #final{
+      display:none;
+      align-items:center;
+      justify-content:center;
+      flex-direction:column;
+      text-align:center;
+      padding:40px;
+    }
+
+    #final h1{
+      font-size:3rem;
+      margin-bottom:40px;
+      font-weight:300;
+    }
+
+    #paragraph{
+      width:75%;
+      line-height:2;
+      font-size:1.3rem;
+      opacity:.85;
+    }
+
+    #song{
+      margin-top:60px;
+    }
+
+    #ending{
+      margin-top:100px;
+      font-size:1.5rem;
+      opacity:.7;
+    }
+
+    /* STARS */
+
+    .stars{
+      position:absolute;
+      width:100%;
+      height:100%;
+      overflow:hidden;
+      top:0;
+      left:0;
+      z-index:0;
+    }
+
+    .star{
+      position:absolute;
+      width:2px;
+      height:2px;
+      background:white;
+      border-radius:50%;
+      opacity:.5;
+      animation:blink 2s infinite alternate;
+    }
+
+    @keyframes blink{
+      from{opacity:.2;}
+      to{opacity:1;}
+    }
+
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+        transform:translateY(20px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    @keyframes float{
+      0%{
+        transform:translateY(0px);
+      }
+      50%{
+        transform:translateY(-10px);
+      }
+      100%{
+        transform:translateY(0px);
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+
+<section id="intro">
+
+  <div class="stars" id="stars"></div>
+
+  <!-- حط صورتكم هنا -->
+  <img src="YOUR_IMAGE_HERE.jpg">
+
+  <h1 id="introText">
+    for the girl i’d choose in every universe.
+  </h1>
+
+  <button id="enterBtn">
+    ENTER
+  </button>
+
+</section>
+
+<!-- TIMELINE -->
+
+<div class="car">🚗</div>
+
+<section id="timeline">
+
+  <div class="road"></div>
+
+  <!-- STOP 1 -->
+
+  <div class="stop">
+    <div class="emoji">🛒</div>
+
+    <h1>supermarket</h1>
+
+    <p>
+      the girl who helped me pick gifts
+      before becoming one.
+    </p>
+  </div>
+
+  <!-- STOP 2 -->
+
+  <div class="stop">
+    <div class="emoji">📱</div>
+
+    <h1>instagram stories</h1>
+
+    <p>
+      from random stories
+      to my favorite story.
+    </p>
+  </div>
+
+  <!-- STOP 3 -->
+
+  <div class="stop">
+    <div class="emoji">🌌</div>
+
+    <h1>dahab</h1>
+
+    <p>
+      somewhere between the sea
+      and the silence...
+      we became us.
+    </p>
+  </div>
+
+  <!-- STOP 4 -->
+
+  <div class="stop">
+    <div class="emoji">🌃</div>
+
+    <h1>parking</h1>
+
+    <p>
+      my favorite place
+      was never the parking spot.
+    </p>
+  </div>
+
+</section>
+
+<!-- DONT PRESS -->
+
+<section id="dontPress">
+
+  <button id="dangerBtn">
+    DON'T PRESS
+  </button>
+
+</section>
+
+<!-- FINAL -->
+
+<section id="final">
+
+  <h1>my favorite moment?</h1>
+
+  <p id="paragraph">
+    every version of life that had you in it.
+    <br><br>
+    happy birthday love.
+  </p>
+
+  <!-- حط لينك الأغنية هنا -->
+
+  <div id="song">
+
+    <iframe style="border-radius:12px"
+      src="YOUR_SPOTIFY_LINK"
+      width="300"
+      height="80"
+      frameBorder="0"
+      allowfullscreen=""
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+    </iframe>
+
+  </div>
+
+  <div id="ending">
+    thank you for existing.
+  </div>
+
+</section>
+
+<script>
+
+  // STARS
+
+  const starsContainer = document.getElementById('stars');
+
+  for(let i = 0; i < 120; i++){
+
+    let star = document.createElement('div');
+
+    star.classList.add('star');
+
+    star.style.top = Math.random() * 100 + "%";
+    star.style.left = Math.random() * 100 + "%";
+
+    star.style.animationDuration =
+      (Math.random() * 3 + 1) + "s";
+
+    starsContainer.appendChild(star);
+  }
+
+  // INTRO
+
+  const introText = document.getElementById('introText');
+  const enterBtn = document.getElementById('enterBtn');
+
+  setTimeout(()=>{
+
+    introText.style.opacity = "0";
+
+    setTimeout(()=>{
+      enterBtn.style.opacity = "1";
+    },1000)
+
+  },5000);
+
+  // ENTER
+
+  enterBtn.addEventListener('click', ()=>{
+
+    document
+      .getElementById('timeline')
+      .scrollIntoView({
+        behavior:'smooth'
+      });
+
+  });
+
+  // CAR MOVEMENT
+
+  window.addEventListener('scroll', ()=>{
+
+    const scrollY = window.scrollY;
+
+    const car = document.querySelector('.car');
+
+    car.style.transform =
+      `translateX(${scrollY * 0.7}px)`;
+
+  });
+
+  // FINAL BUTTON
+
+  const dangerBtn =
+    document.getElementById('dangerBtn');
+
+  const final =
+    document.getElementById('final');
+
+  dangerBtn.addEventListener('click', ()=>{
+
+    final.style.display = "flex";
+
+    final.scrollIntoView({
+      behavior:'smooth'
+    });
+
+  });
+
+</script>
+
+</body>
+</html>
